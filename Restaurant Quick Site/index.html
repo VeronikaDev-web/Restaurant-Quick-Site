@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Tavola — Restaurant</title>
+<meta name="description" content="La Tavola — Italian restaurant. Fast service, fresh menu, table reservations and takeaway.">
+<meta name="keywords" content="restaurant, italian food, pizza, pasta, takeaway">
+<meta name="author" content="La Tavola">
+<meta property="og:title" content="La Tavola Restaurant">
+<meta property="og:type" content="restaurant">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Restaurant",
+ "name": "La Tavola",
+ "servesCuisine": "Italian",
+ "telephone": "+123456789",
+ "address": {
+   "@type": "PostalAddress",
+   "streetAddress": "123 Food Street",
+   "addressLocality": "City",
+   "addressCountry": "US"
+ },
+ "openingHours": "Mo-Su 11:00-22:00"
+}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+  <nav class="nav">
+    <p class="hours">Open daily: 11:00 — 22:00</p>
+    <div class="logo">La Tavola</div>
+    <div class="nav-links">
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#reserve">Reserve</a>
+    </div>
+  </nav>
+
+  <div class="hero-content">
+    <h1>Authentic Italian Kitchen</h1>
+    <p>Fresh ingredients. Handmade pasta. Wood-fired pizza.</p>
+    <a href="#menu" class="btn">View Menu</a>
+  </div>
+</header>
+
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>
+    Family restaurant serving traditional Italian dishes with modern touch.
+    Local ingredients, seasonal menu, warm atmosphere.
+  </p>
+</section>
+
+<section id="menu" class="section dark">
+<h2>Menu</h2>
+
+<h3 class="menu-cat">Pizza</h3>
+<div class="menu-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604382355076-af4b0eb60143" loading="lazy">
+<h3>Margherita</h3>
+<p>Tomato, mozzarella, basil</p>
+<div class="badges">
+<span class="badge hit">HIT</span>
+<span class="badge veg">VEG</span>
+</div>
+<span class="price">$12</span>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65" loading="lazy">
+<h3>Diavola</h3>
+<p>Spicy salami</p>
+<div class="badges">
+<span class="badge hot">HOT</span>
+</div>
+<span class="price">$14</span>
+</div>
+
+</div>
+
+<h3 class="menu-cat">Pasta</h3>
+<div class="menu-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9" loading="lazy">
+<h3>Truffle Pasta</h3>
+<p>Cream & truffle</p>
+<div class="badges">
+<span class="badge hit">Chef Choice</span>
+</div>
+<span class="price">$18</span>
+</div>
+
+</div>
+</section>
+
+<section id="reserve" class="section">
+  <h2>Reserve a Table</h2>
+
+  <form class="form">
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="date" required>
+    <input type="time" required>
+    <button class="btn">Book Now</button>
+  </form>
+</section>
+
+<section id="contact" class="section dark">
+  <h2>Contact</h2>
+  <p>123 Food Street</p>
+  <p>Open: 11:00 — 22:00</p>
+  <a class="btn" href="tel:+123456789">Call Now</a>
+  <a class="btn" href="https://wa.me/123456789">WhatsApp</a>
+</section>
+
+<footer>
+  © 2026 La Tavola Restaurant
+</footer>
+
+<script src="script.js"></script>
+<div class="mobile-bar">
+<a href="tel:+123456789">Call</a>
+<a href="#menu">Menu</a>
+<a href="#reserve">Book</a>
+<a href="https://wa.me/123456789">WhatsApp</a>
+</div>
+</body>
+</html>
